@@ -6,9 +6,9 @@ Install **zel**, the Zellij documentation and product website CLI by **Shebka**:
 brew install mylife-inc/tap/zel
 ```
 
-This tap currently supplies **0.2.0-rc.26**, a development preview. It supports
+This tap currently supplies **0.2.0-rc.28**, a development preview. It supports
 Apple Silicon and Intel Macs, and ARM64 and x86-64 Linux with glibc. The formula
-uses the checksummed native binaries from our [public release mirror](https://github.com/mylife-inc/releases/releases/tag/zellij-v0.2.0-rc.26).
+uses the checksummed native binaries from our [public release mirror](https://github.com/mylife-inc/releases/releases/tag/zellij-v0.2.0-rc.28).
 Zellij is the website engine; it is unrelated to the terminal multiplexer with
 the same name. `mylife-inc` is Shebka's existing GitHub account.
 
@@ -82,9 +82,14 @@ use the matching versioned engine image.
 
 Homebrew keeps the executable in its managed Cellar/prefix. Zellij downloads use `ZELLIJ_HOME`, defaulting to `~/Dev/config/zellij`: renderer packages live under `cache/engines`, remote templates under `cache/templates`, editable sources under `cache/sources`, development dependencies under `cache/development`, and PDF compilers under `cache/pdf`. Set an absolute `ZELLIJ_HOME` to change that resource root. Standalone installers use its `bin` directory; Homebrew installation paths stay managed by Homebrew. Existing caches are not silently moved.
 
-Rc.26 preserves the frosted navigation header without animating its backdrop
-filter. The earlier keyboard-focus correction remains included. Rebuild an
-existing website with this version to receive the updated renderer.
+Rc.28 rejects layout-changing edits during a flat-folder watch or preview
+session. Preview keeps the last working export and recovers after restoring
+the original layout. Stop and restart when intentionally converting a flat
+folder to `zel.yaml` plus `content/`. Earlier navigation rendering and focus
+corrections remain included. Windows development retries pending preparation
+after an asset sharing lock clears, without another save or restart. Cached
+development also retries transient session cleanup errors and reports any
+folder it cannot remove.
 
 ## Update or remove
 
