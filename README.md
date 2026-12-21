@@ -6,9 +6,9 @@ Install **zel**, the Zellij documentation and product website CLI by **Shebka**:
 brew install mylife-inc/tap/zel
 ```
 
-This tap currently supplies **0.2.0-rc.28**, a development preview. It supports
+This tap currently supplies **0.2.0-rc.29**, a development preview. It supports
 Apple Silicon and Intel Macs, and ARM64 and x86-64 Linux with glibc. The formula
-uses the checksummed native binaries from our [public release mirror](https://github.com/mylife-inc/releases/releases/tag/zellij-v0.2.0-rc.28).
+uses the checksummed native binaries from our [public release mirror](https://github.com/mylife-inc/releases/releases/tag/zellij-v0.2.0-rc.29).
 Zellij is the website engine; it is unrelated to the terminal multiplexer with
 the same name. `mylife-inc` is Shebka's existing GitHub account.
 
@@ -25,6 +25,11 @@ preview. Portable web-only builds run entirely inside the native CLI. Rich build
 download a matching renderer once, then reuse it from the cache. Neither needs
 separately installed Docker, Node.js, npm or Python. Use `zel build my-docs --offline`
 after the renderer is cached. Rich `--target static` builds share the cache for HTTP hosting. Image builds and explicitly selected container development/PDF retain their container prerequisites.
+
+To publish one document, run `zel html chapter.md` or `zel pdf chapter.md`.
+These commands also accept MDX and YAML files. Use `zel compile chapter.md -o notes.html`
+to choose the filename. See [single-document compilation](https://zellij.shebka.net/cli/compile).
+
 Use `zel pdf my-book` for PDF only, or `zel bp my-book` for a website with a
 PDF download. PDF uses the verified cached compiler by default, without installed
 Docker, Node.js, Python or TeX. The optional compiler is about 12 MB and reuses
@@ -114,7 +119,7 @@ agreed product-completion and acceptance gates.
 ## Maintainers
 
 The formula is generated in [mylife-inc/Zellij](https://github.com/mylife-inc/Zellij)
-with `scripts/homebrew-formula.mjs` from a release's verified `SHA256SUMS`.
+with `engine/scripts/homebrew-formula.mjs` from a release's verified `SHA256SUMS`.
 Each release also attaches the generated `zel.rb`. After native release
 acceptance succeeds, copy that exact formula to `Formula/zel.rb`, update this
 README's version, and run this repository's four-platform acceptance workflow.
