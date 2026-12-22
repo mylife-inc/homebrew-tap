@@ -2,28 +2,28 @@
 class Zel < Formula
   desc "Build portable documentation and product websites with Zellij"
   homepage "https://zellij.shebka.net"
-  version "0.2.0-rc.29"
+  version "0.2.0-rc.30"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.29/zel-v0.2.0-rc.29-aarch64-apple-darwin.tar.gz"
-      sha256 "fb244e0b62fb0902a6b3f5b98a4af6c590fe90ba3463d8af27afd3e9456b8b26"
+      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.30/zel-v0.2.0-rc.30-aarch64-apple-darwin.tar.gz"
+      sha256 "ff843988ce8b62a8ddbc3b2982897b1cc4b71bf5b42fbf4485b7f3eb1655369b"
     end
     on_intel do
-      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.29/zel-v0.2.0-rc.29-x86_64-apple-darwin.tar.gz"
-      sha256 "5e701d07e05c6ad739d69a34467d36b7ec6866a7e6c9c73d4853bb9b3ba8911c"
+      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.30/zel-v0.2.0-rc.30-x86_64-apple-darwin.tar.gz"
+      sha256 "c8cd2e18ac9e86fbf148b54b7dcc7d3b5ba5b1123af85db6c516745107eebd0a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.29/zel-v0.2.0-rc.29-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "18c919a4b3f3bb0130a194684f08a54e7aa0bcfdef389faeaee80fadb1a40e95"
+      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.30/zel-v0.2.0-rc.30-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "c05709fd234020703b20cc2532922197ef9a689bfa6859997728b7c2784bc5fa"
     end
     on_intel do
-      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.29/zel-v0.2.0-rc.29-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4953d9a83f46ab6a8f64fb4201ec6bf2fb29f8d7284b01f889aa26ed3a1b95ff"
+      url "https://github.com/mylife-inc/releases/releases/download/zellij-v0.2.0-rc.30/zel-v0.2.0-rc.30-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cae72502db6b67e1e57811a3552a0a8d6f3489cb6165cb3991a2adec4a81414b"
     end
   end
 
@@ -40,12 +40,12 @@ class Zel < Formula
 
   def caveats
     <<~EOS
-      This installs development preview 0.2.0-rc.29.
+      This installs development preview 0.2.0-rc.30.
       Update with: brew upgrade mylife-inc/tap/zel
       Portable Markdown builds need no container runtime.
       Rich file builds download their own verified renderer once.
       Container operations use this matching image:
-        export ZELLIJ_IMAGE=ghcr.io/mylife-inc/zellij-base:0.2.0-rc.29
+        export ZELLIJ_IMAGE=ghcr.io/mylife-inc/zellij-base:0.2.0-rc.30
     EOS
   end
 
